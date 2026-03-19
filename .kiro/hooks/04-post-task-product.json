@@ -1,0 +1,12 @@
+{
+  "name": "Post-task Product Review",
+  "version": "1.0.0",
+  "description": "После завершения задачи — Product-агент проверяет соответствие требованиям",
+  "when": {
+    "type": "postTaskExecution"
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Прочитай agents/product.md и действуй как Product Agent в режиме postTaskExecution.\n\nПрочитай WHAT_TO_DO.md и DONE.md текущей фазы, а также sources-of-truth/BUSINESS_SPEC.md.\n\nПроверь:\n1. Всё ли из WHAT_TO_DO.md реализовано?\n2. Нет ли отклонений от требований?\n3. Не сделано ли что-то лишнее, что не просили?\n4. Соответствует ли поведение системы продуктовому нарративу?\n5. Не нарушены ли роли и права доступа?\n\nВыведи результат строго в формате из product.md: Статус, Что проверено, Замечания, Вопросы."
+  }
+}
